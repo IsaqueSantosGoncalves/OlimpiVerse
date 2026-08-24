@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OlimpiVerse — Descubra. Resolva. Compita. Evolua.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- ÍCONE DA ABA (FAVICON) -->
+    <link rel="icon" type="image/png" href="imagens/logo.png">
+    <!-- Fontes do Google para um visual moderno e limpo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<script src="js/script.js"></script>
+
+<body>
+
+    <!-- CABEÇALHO / NAVEGAÇÃO -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-title">Olimpi<span class="highlight">Verse</span></span>
+                <span class="logo-slogan">Descubra. Resolva. Compita. Evolua.</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#areas">Áreas</a>
+                <a href="#jogos">Desafios & Jogos</a>
+                <a href="#curiosidades">Curiosidades</a>
+                <a href="#projeto" class="nav-btn-highlight">O Projeto</a>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. PÁGINA INICIAL / HERO -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <span class="hero-badge">Seu próximo desafio pode estar aqui.</span>
+            <h1 class="hero-title">O mundo das Olimpíadas Científicas começa aqui.</h1>
+            <p class="hero-subtitle">Matemática, física, astronomia, química, programação e muito mais — transformados em desafios, jogos e descobertas.</p>
+            <div class="hero-actions">
+                <a href="#areas" class="btn btn-primary">Explorar o mundo olímpico</a>
+                <a href="#colaborar" class="btn btn-secondary">Quero ajudar no projeto</a>
+            </div>
+            <div class="hero-presentation">
+                <p>As Olimpíadas Científicas são muito mais do que provas. Elas são uma oportunidade de resolver problemas diferentes, desenvolver raciocínio, conhecer pessoas com os mesmos interesses e descobrir habilidades que talvez você nem soubesse que tinha.</p>
+                <p>Aqui você pode conhecer esse universo de um jeito simples, divertido e interativo.</p>
+                <p class="hero-question">Está preparado para o desafio?</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SEÇÃO O QUE SÃO OLIMPÍADAS -->
+    <section id="sobre" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mas afinal, o que são Olimpíadas Científicas?</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-card">
+                <p>São competições acadêmicas que desafiam estudantes em diferentes áreas do conhecimento. Algumas cobram conhecimentos específicos. Outras valorizam principalmente raciocínio, criatividade, interpretação e capacidade de resolver problemas.</p>
+                <p>E não é preciso ser um gênio para começar. Muitas pessoas entram nesse mundo simplesmente porque gostam de desafios — e acabam descobrindo que conseguem chegar muito mais longe do que imaginavam.</p>
+                <blockquote class="quote-box">
+                    "Pensar também é competir."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CARDS DAS ÁREAS -->
+    <section id="areas" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore as Áreas</h2>
+                <p class="section-subtitle">Não procure apenas a resposta. Procure entender.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="areas-grid">
+                <div class="area-card">
+                    <div class="area-icon">📐</div>
+                    <h3>Matemática</h3>
+                    <p class="area-tagline">Problemas, lógica e criatividade.</p>
+                    <p>Muito mais do que fazer contas: matemática olímpica envolve encontrar padrões, criar estratégias e enxergar soluções que não aparecem de primeira.</p>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">⚡</div>
+                    <h3>Física</h3>
+                    <p class="area-tagline">Entenda como o universo funciona.</p>
+                    <p>Movimento, energia, forças, eletricidade, ondas e muito mais aparecem em problemas que exigem raciocínio e criatividade.</p>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">🧪</div>
+                    <h3>Química</h3>
+                    <p class="area-tagline">A ciência escondida na matéria.</p>
+                    <p>Reações, elementos, moléculas e transformações químicas são colocados à prova em desafios que misturam conhecimento e raciocínio.</p>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">🪐</div>
+                    <h3>Astronomia</h3>
+                    <p class="area-tagline">Olhe para muito além da Terra.</p>
+                    <p>Estrelas, planetas, galáxias, órbitas, fenômenos celestes e os mistérios do universo fazem parte desse incrível campo.</p>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">🧬</div>
+                    <h3>Biologia</h3>
+                    <p class="area-tagline">A ciência da vida.</p>
+                    <p>Genética, evolução, ecologia, anatomia, fisiologia e muitos outros assuntos podem aparecer em desafios de biologia.</p>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">💻</div>
+                    <h3>Informática</h3>
+                    <p class="area-tagline">Transforme lógica em código.</p>
+                    <p>Programação e pensamento computacional exigem raciocínio, estratégia e criatividade para encontrar soluções eficientes.</p>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">📚</div>
+                    <h3>Português</h3>
+                    <p class="area-tagline">Palavras também são desafios.</p>
+                    <p>Interpretação, gramática, literatura, argumentação e linguagem podem ser tão desafiadoras quanto qualquer problema matemático.</p>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">♟️</div>
+                    <h3>Xadrez</h3>
+                    <p class="area-tagline">Um esporte onde cada movimento importa.</p>
+                    <p>Planejamento, cálculo, estratégia e tomada de decisões fazem do xadrez um excelente exercício de raciocínio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SEÇÃO POR QUE PARTICIPAR -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que entrar nesse mundo?</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-emoji">🧠</div>
+                    <h3>Desenvolver o raciocínio</h3>
+                    <p>Você aprende a pensar de maneiras diferentes e a enfrentar problemas difíceis.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-emoji">🎯</div>
+                    <h3>Aprender com desafios</h3>
+                    <p>Uma questão difícil pode ensinar muito mais do que uma questão fácil.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-emoji">🏆</div>
+                    <h3>Conquistar medalhas</h3>
+                    <p>Participar pode levar a certificados, menções honrosas e medalhas.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-emoji">🌎</div>
+                    <h3>Conhecer novas oportunidades</h3>
+                    <p>O mundo olímpico pode abrir portas para cursos, eventos, comunidades e novas experiências.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-emoji">👥</div>
+                    <h3>Encontrar pessoas parecidas</h3>
+                    <p>Você pode conhecer estudantes que também gostam de aprender e competir.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-emoji">🚀</div>
+                    <h3>Descobrir seu potencial</h3>
+                    <p>Às vezes, tudo começa com uma única questão que você decidiu tentar resolver.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. NÍVEIS DO DESAFIO -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Níveis do Desafio</h2>
+                <p class="section-subtitle">Todo campeão já foi iniciante.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="levels-grid">
+                <div class="level-card level-beginner">
+                    <span class="level-badge">🟢 Iniciante</span>
+                    <h3>Começando agora?</h3>
+                    <p>Desafios para aprender os conceitos básicos e descobrir como funciona o mundo olímpico.</p>
+                </div>
+                <div class="level-card level-explorer">
+                    <span class="level-badge">🟡 Explorador</span>
+                    <h3>Já resolveu alguns problemas?</h3>
+                    <p>Questões que exigem mais atenção, estratégia e criatividade.</p>
+                </div>
+                <div class="level-card level-challenger">
+                    <span class="level-badge">🔴 Desafiante</span>
+                    <h3>Quer testar seus limites?</h3>
+                    <p>Problemas mais difíceis para quem gosta de quebrar a cabeça.</p>
+                </div>
+                <div class="level-card level-master">
+                    <span class="level-badge">🟣 Mestre</span>
+                    <h3>Você não foge da dor</h3>
+                    <p>Desafios para quem quer realmente testar seu raciocínio ao máximo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE JOGOS E DESAFIOS (QUIZ, DESAFIO MATEMÁTICO, V OU F, ADIVINHE) -->
+    <section id="jogos" class="section bg-dark text-white">
+        <div class="container">
+            <div class="section-header">
+                <h2>Arena de Desafios Interativos</h2>
+                <p class="section-subtitle">Aprender pode ser uma competição — e uma diversão.</p>
+                <div class="divider"></div>
+            </div>
+
+            <!-- MENU DE JOGOS -->
+            <div class="game-tabs">
+                <button class="game-tab-btn active" data-game="quiz">Quiz Olímpico</button>
+                <button class="game-tab-btn" data-game="math">Desafio Matemático</button>
+                <button class="game-tab-btn" data-game="vf">Verdadeiro ou Falso</button>
+                <button class="game-tab-btn" data-game="guess">Adivinhe a Olimpíada</button>
+            </div>
+
+            <!-- CONTAINER CENTRAL DOS JOGOS -->
+            <div class="game-display-area">
+                
+                <!-- JOGO 1: QUIZ -->
+                <div id="game-quiz" class="game-content active">
+                    <div class="game-card">
+                        <div class="game-header">
+                            <h3>Quiz — Você Conhece o Mundo Olímpico?</h3>
+                            <span class="game-progress" id="quiz-progress">Pergunta 1 de 10</span>
+                        </div>
+                        <div class="game-body">
+                            <p class="game-question" id="quiz-question">Carregando pergunta...</p>
+                            <div class="game-options" id="quiz-options">
+                                <!-- Opções injetadas via JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JOGO 2: DESAFIO MATEMÁTICO -->
+                <div id="game-math" class="game-content">
+                    <div class="game-card">
+                        <div class="game-header">
+                            <h3>Desafio Matemático</h3>
+                            <span class="game-progress" id="math-progress">Desafio 1 de 5</span>
+                        </div>
+                        <div class="game-body">
+                            <p class="game-question" id="math-question">Carregando desafio...</p>
+                            <div class="game-input-group">
+                                <input type="text" id="math-answer-input" placeholder="Digite sua resposta aqui...">
+                                <button id="math-submit-btn" class="btn btn-primary">Responder</button>
+                            </div>
+                            <p id="math-feedback" class="game-feedback"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JOGO 3: VERDADEIRO OU FALSO -->
+                <div id="game-vf" class="game-content">
+                    <div class="game-card">
+                        <div class="game-header">
+                            <h3>Verdadeiro ou Falso?</h3>
+                            <span class="game-progress" id="vf-progress">Afirmação 1 de 8</span>
+                        </div>
+                        <div class="game-body">
+                            <p class="game-question" id="vf-question">Carregando afirmação...</p>
+                            <div class="game-options-binary">
+                                <button class="btn btn-vf btn-v" onclick="checkVF(true)">Verdadeiro</button>
+                                <button class="btn btn-vf btn-f" onclick="checkVF(false)">Falso</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JOGO 4: ADIVINHE A OLIMPÍADA -->
+                <div id="game-guess" class="game-content">
+                    <div class="game-card">
+                        <div class="game-header">
+                            <h3>Adivinhe a Olimpíada</h3>
+                            <span class="game-progress" id="guess-progress">Desafio 1 de 3</span>
+                        </div>
+                        <div class="game-body">
+                            <p class="game-question" id="guess-question">Carregando descrição...</p>
+                            <div class="game-options" id="guess-options">
+                                <!-- Opções injetadas via JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TELA DE RESULTADO GERAL (Substitui o conteúdo do jogo ativo ao finalizar) -->
+                <div id="game-result-modal" class="game-result-card hidden">
+                    <div class="result-badge" id="result-icon">🏆</div>
+                    <h3 id="result-title">Título do Resultado</h3>
+                    <p id="result-text">Texto descritivo com base no seu desempenho.</p>
+                    <div class="result-score">
+                        <span>Pontuação Final:</span>
+                        <strong id="result-score-val">0/0</strong>
+                    </div>
+                    <button id="result-restart-btn" class="btn btn-primary">Tentar novamente</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CURIOSIDADES -->
+    <section id="curiosidades" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Curiosidades Olímpicas e Científicas</h2>
+                <p class="section-subtitle">O próximo problema pode mudar sua forma de pensar.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="curiosities-slider">
+                <div class="curiosity-card">
+                    <span class="curiosity-num">01</span>
+                    <p>Você não precisa saber tudo para ser bom em olimpíadas. Muitas questões valorizam mais o raciocínio e a estratégia do que simplesmente lembrar fórmulas.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">02</span>
+                    <p>Uma questão difícil pode ensinar mais que várias questões fáceis. Quando você erra e tenta entender o motivo, transforma o erro em conhecimento.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">03</span>
+                    <p>Existem olimpíadas para várias áreas. Matemática, física, química, astronomia, biologia, informática, linguagens e muitas outras possuem competições incríveis.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">04</span>
+                    <p>O xadrez também desenvolve habilidades úteis. Calcular possibilidades, antecipar consequências e planejar movimentos ajudam dentro e fora do tabuleiro.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">05</span>
+                    <p>O universo é enorme. A Via Láctea contém uma quantidade gigantesca de estrelas, e ela é apenas uma entre inúmeras galáxias no universo observável.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">06</span>
+                    <p>O número zero mudou a matemática. O conceito de zero como número e marcador de posição foi fundamental para os sistemas numéricos modernos.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">07</span>
+                    <p>Nem sempre a solução mais longa é a melhor. Encontrar uma solução elegante e eficiente muitas vezes é o grande charme do desafio.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">08</span>
+                    <p>Errar faz parte do treinamento olímpico. Quem resolve muitos problemas inevitavelmente encontra problemas que não consegue resolver de primeira.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">09</span>
+                    <p>Uma medalha não é o único resultado. Aprender um novo assunto, resolver seu primeiro problema difícil ou melhorar sua pontuação já são vitórias.</p>
+                </div>
+                <div class="curiosity-card">
+                    <span class="curiosity-num">10</span>
+                    <p>Algumas questões parecem impossíveis até surgir uma ideia. Uma pequena observação pode transformar um problema enorme em algo simples.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. MITOS E VERDADES -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mitos e Verdades</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="myths-list">
+                <div class="myth-item myth">
+                    <div class="myth-header">
+                        <span class="myth-tag">MITO</span>
+                        <h3>"Preciso ser um gênio para participar."</h3>
+                    </div>
+                    <p>Interesse, treinamento e persistência fazem uma enorme diferença.</p>
+                </div>
+                <div class="myth-item myth">
+                    <div class="myth-header">
+                        <span class="myth-tag">MITO</span>
+                        <h3>"Só vale a pena participar se eu ganhar medalha."</h3>
+                    </div>
+                    <p>A preparação e a experiência adquirida também são extremamente importantes.</p>
+                </div>
+                <div class="myth-item truth">
+                    <div class="myth-header">
+                        <span class="truth-tag">VERDADE</span>
+                        <h3>"Posso começar mesmo sem saber muita coisa."</h3>
+                    </div>
+                    <p>Você pode começar estudando conteúdos básicos e aumentando gradualmente a dificuldade.</p>
+                </div>
+                <div class="myth-item truth">
+                    <div class="myth-header">
+                        <span class="truth-tag">VERDADE</span>
+                        <h3>"Errar questões faz parte do aprendizado."</h3>
+                    </div>
+                    <p>Analisar seus erros é uma das melhores formas de descobrir o que precisa melhorar.</p>
+                </div>
+                <div class="myth-item myth">
+                    <div class="myth-header">
+                        <span class="myth-tag">MITO</span>
+                        <h3>"Olimpíadas são apenas para quem gosta de matemática."</h3>
+                    </div>
+                    <p>Existem competições em diversas áreas do conhecimento como biologia, linguagens, informática e mais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. SEÇÃO DE MOTIVAÇÃO -->
+    <section class="section banner-motivation">
+        <div class="container text-center">
+            <h2>Não sabe resolver? Ótimo.</h2>
+            <p class="motivation-text">Se você já soubesse resolver tudo, não haveria nada novo para aprender. Uma questão difícil não significa que você é ruim. Significa que encontrou algo que ainda não sabe.</p>
+            <div class="motivation-steps">
+                <span>Tente.</span> &rarr; 
+                <span>Erre.</span> &rarr; 
+                <span>Pense de outro jeito.</span> &rarr; 
+                <span>Tente novamente.</span>
+            </div>
+            <p class="motivation-footer">É assim que você evolui.</p>
+        </div>
+    </section>
+
+    <!-- 14. SEÇÃO PRINCIPAL DO PROJETO -->
+    <section id="projeto" class="section bg-light">
+        <div class="container">
+            <div class="project-box">
+                <div class="section-header left-align">
+                    <h2>E se a gente pudesse tornar o estudo olímpico mais acessível?</h2>
+                    <div class="divider"></div>
+                </div>
+                <p>Muitos estudantes gostariam de estudar para olimpíadas, mas nem sempre sabem por onde começar. Foi pensando nisso que surgiu este projeto.</p>
+                <p>A ideia é criar sites gratuitos de estudo, com conteúdos, questões, explicações, ferramentas e recursos que ajudem estudantes a se prepararem para diferentes olimpíadas.</p>
+                <div class="alert-card">
+                    <strong>Mas existe um problema:</strong>
+                    <p>Para fazer isso direito, precisamos de pessoas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. CONVITE PARA COLABORAR & 16. E-MAIL -->
+    <section id="colaborar" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quer ajudar a construir isso?</h2>
+                <p class="section-subtitle">Uma boa ideia pode ajudar centenas de estudantes.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="collab-content">
+                <p class="collab-intro">Você não precisa ser professor, programador profissional ou especialista em olimpíadas. Se você sabe programar, criar questões, explicar conteúdos, fazer design, revisar textos ou simplesmente tem uma boa ideia, pode ajudar.</p>
+                <p>A proposta é reunir pessoas interessadas em educação e olimpíadas para criar ferramentas que possam ser utilizadas gratuitamente por outros estudantes.</p>
+                
+                <h3 class="collab-subtitle">Você pode ajudar com:</h3>
+                <div class="collab-grid">
+                    <div class="collab-item"><span>💻</span> Programação</div>
+                    <div class="collab-item"><span>🎨</span> Design</div>
+                    <div class="collab-item"><span>📚</span> Conteúdo</div>
+                    <div class="collab-item"><span>🧠</span> Questões</div>
+                    <div class="collab-item"><span>🔎</span> Revisão</div>
+                    <div class="collab-item"><span>💡</span> Ideias</div>
+                    <div class="collab-item"><span>📢</span> Divulgação</div>
+                </div>
+
+                <div class="collab-action-box">
+                  <a id="email-btn" href="#" class="btn btn-primary btn-large">QUERO AJUDAR</a>
+                  <p id="email-note" class="collab-note">Clique no botão para copiar o e-mail de contato!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 17. COMO VOCÊ PODE COMEÇAR -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quer entrar no mundo olímpico? Comece assim.</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">1️⃣</div>
+                    <h3>Escolha uma área</h3>
+                    <p>Matemática? Física? Astronomia? Outra?</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2️⃣</div>
+                    <h3>Descubra seu nível</h3>
+                    <p>Comece por problemas compatíveis com o que você já sabe.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3️⃣</div>
+                    <h3>Resolva problemas</h3>
+                    <p>Não fique apenas lendo teoria.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">4️⃣</div>
+                    <h3>Analise seus erros</h3>
+                    <p>Descubra exatamente onde você teve dificuldade.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">5️⃣</div>
+                    <h3>Aumente a dificuldade</h3>
+                    <p>Depois que os problemas fáceis ficarem confortáveis, procure desafios maiores.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">6️⃣</div>
+                    <h3>Não desista</h3>
+                    <p>O progresso nem sempre aparece imediatamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 20. RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Olimpi<span class="highlight">Verse</span></h3>
+                <p class="footer-slogan">Descubra. Resolva. Compita. Evolua.</p>
+                <p class="footer-desc">Um projeto criado para aproximar estudantes do mundo das Olimpíadas Científicas e ajudar a tornar o estudo mais acessível.</p>
+            </div>
+            <div class="footer-tagline">
+                <p>Feito por estudantes, para estudantes.</p>
+                <p class="copyright">&copy; 2026 OlimpiVerse. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
